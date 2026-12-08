@@ -1,0 +1,50 @@
+MESSAGE 1
+- Tool used:ChatGPT
+
+- Original prompt: wite me an email for my boss
+
+- Result:  A general professional email template. It lacked information about the recipient, the purpose of the email, and the situation.
+
+
+- Improved prompt: I am a project manager at Lumio, a 40-person company that makes lamps and light fittings. Our company is moving its headquarters from Light City to Magrathea in five weeks, and I have decided to relocate with my family. Write a professional but friendly email to my manager, Marek, asking him to clarify the relocation arrangements. I need to know the exact moving date, what employees are expected to prepare, whether transportation and relocation expenses are covered, and whether there will be any changes to our work arrangements. Keep the email concise and use a clear subject line.
+
+- Result: 
+The AI initially generated a generic professional email template. After providing the context about Lumio's relocation to Magrathea, it generated a specific email addressed to Marek, asking about the relocation date, employee preparations, transportation expenses, and changes to work arrangements.
+
+										
+- What made the difference: Providing the professional context, the recipient's name, and specific questions helped the AI generate an email that addressed an actual situation instead of a generic message.
+........................................................................................................................................................................................................
+
+MESSAGE 2
+- Tool used: ChatGPT
+
+- Original prompt: dinner idea 
+
+- Result: A general dinner suggestion without considering the number of people, children's preferences, preparation time, or dietary restrictions.
+
+- Improved prompt: You are an experienced home chef. I live with my partner and our two children, aged 9 and 6. Suggest a complete dinner for five people because my friend Sam is visiting us in three days. Sam has a nut allergy, so the entire meal must be completely nut-free, including hidden ingredients and possible cross-contamination. I am also busy preparing for our family relocation to Magrathea in five weeks, so I need something practical that takes no more than 30 minutes to prepare. Include a main course, a side dish, and a dessert. Make the meal delicious, family-friendly, and impressive enough for a guest. List the ingredients, preparation steps, and allergy precautions.
+
+
+- Result: 
+After providing the family details, time limit, and Sam's nut allergy, the AI suggested a complete dinner consisting of lemon garlic chicken, creamy mashed potatoes, and chocolate-covered strawberries, with allergy precautions.
+
+- What made the difference: Specifying the household size, children's ages, guest allergy, time limit, and desired meal structure made the recommendation more practical and suitable for the occasion.
+
+.........................................................................................................................................................................................................
+
+........................................................................................................................................................................................................
+
+MESSAGE 3
+- Tool used: ChatGPT
+
+- Original prompt: explain pensions
+
+- Result: An explanation of pensions, describing them as money people receive after retirement, usually funded through savings or contributions during their working years.
+
+- Improved prompt: My 9-year-old child asked me why their grandmother does not go to work anymore. Explain pensions in a simple and friendly way that a 9-year-old can understand. Use an everyday example or a short story to explain what happens when people get older, stop working, and receive money to help them pay for their needs. Avoid complicated financial terminology and keep the explanation short and engaging.
+
+- Result: 
+After specifying that the explanation was for a nine-year-old child, it simplified the concept using the example of Grandma saving money during her working years and receiving a pension after retirement.
+- What made the difference: Giving the AI the child's age, the reason for the question, and the preferred explanation style helped it adapt a complicated financial topic into an understandable everyday example.
+
+
